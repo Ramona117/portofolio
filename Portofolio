@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Muhammad Rhamanda Fadilla</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #1f618d, #2874a6);
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    header p {
+      margin: 0.5rem 0 0;
+    }
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    h2 {
+      border-left: 5px solid #1f618d;
+      padding-left: 10px;
+      margin-bottom: 1rem;
+      color: #1f618d;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin-bottom: 0.5rem;
+    }
+    .icon {
+      color: #1f618d;
+      margin-right: 8px;
+    }
+    .project {
+      margin-bottom: 1.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #1f618d;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Muhammad Rhamanda Fadilla</h1>
+    <p><i class="fas fa-envelope icon"></i> ramadhafadilla@gmail.com | <i class="fab fa-linkedin icon"></i> <a href="https://linkedin.com/in/ramandhaf" target="_blank" style="color: white; text-decoration: underline;">LinkedIn</a></p>
+  </header>
+
+  <section>
+    <h2>Profil Singkat</h2>
+    <p>Lulusan <strong>Universitas Brawijaya</strong> tahun 2020 dengan pengalaman lebih dari 3 tahun di bidang <strong>pengujian perangkat lunak</strong>. Spesialisasi dalam <strong>manual dan automation testing</strong>, pengujian fungsional, serta pengujian tampilan (UI/UX). Terbiasa melakukan pengujian pada berbagai platform seperti <strong>web, mobile, desktop, dan hardware</strong> dengan pendekatan yang sistematis dan detail-oriented.</p>
+  </section>
+
+  <section>
+    <h2>Keahlian & Tools</h2>
+    <ul>
+      <li><i class="fas fa-code icon"></i> Manual Testing, Automation Testing, API Testing, Hardware Testing, Mobile Testing, Desktop Testing, Web Testing</li>
+      <li><i class="fas fa-tools icon"></i> Postman, Selenium, JIRA, Asana, Hoppscotch, Katalon Studio</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Pengalaman Kerja & Proyek</h2>
+    <div class="project">
+      <strong>POS – Ranch Market</strong>
+      <p>Pengujian fungsional dan UI untuk aplikasi Point of Sales. Mengidentifikasi bug dan memberikan rekomendasi perbaikan kepada tim developer.</p>
+    </div>
+    <div class="project">
+      <strong>Dompet Digital – SALDOMU</strong>
+      <p>Pengujian API dan integrasi pembayaran. Regression testing sebelum rilis versi baru.</p>
+    </div>
+    <div class="project">
+      <strong>HRIS Internal & Petty Cash System</strong>
+      <p>Pengujian alur sistem HRIS internal untuk manajemen data karyawan. Validasi fitur pengelolaan petty cash.</p>
+    </div>
+    <div class="project">
+      <strong>Reservation Booking – BLACK OWL</strong>
+      <p>Functional dan UI testing untuk sistem reservasi berbasis website. Membuat test case dan test report terstruktur untuk evaluasi manajemen.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Metodologi & Pendekatan Testing</h2>
+    <p>Waterfall, SDLC (Software Development Life Cycle), Agile</p>
+  </section>
+
+  <section>
+    <h2>Contoh Hasil Kerja</h2>
+    <p>Terlampir: Test case, Bug report, Screenshot hasil automation script</p>
+  </section>
+
+  <section>
+    <h2>Sertifikasi & Pelatihan</h2>
+    <p>Tidak ada</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Muhammad Rhamanda Fadilla
+  </footer>
+</body>
+</html>
